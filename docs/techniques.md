@@ -885,16 +885,16 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
 
             $$
             \begin{array}{rrcrcrcrcrcrcrcrcr}
-            {\min} & {2\,x_{11}} & {+} & {4\,x_{12}} & {+} & {3\,x_{21}} & {+} & {x_{22}} & {+} & {3\,y_{11}} & {+} & {5\,y_{12}} & {+} & {4\,y_{21}} & {+} & {2\,y_{22}} \\[1ex]
-            \text{subject to} & {x_{11}} & {+} & {x_{12}} &  &  &  &  &  &  &  &  &  &  &  &  & {\le} & {50} \\[1ex]
-            &  &  &  &  & {x_{21}} & {+} & {x_{22}} &  &  &  &  &  &  &  &  & {\le} & {40} \\[1ex]
-            & {x_{11}} &  &  & {+} & {x_{21}} &  &  & {-} & {y_{11}} & {-} & {y_{12}} &  &  &  &  & {=} & {0} \\[1ex]
-            &  &  & {x_{12}} &  &  & {+} & {x_{22}} &  &  &  &  & {-} & {y_{21}} & {-} & {y_{22}} & {=} & {0} \\[1ex]
-            & {x_{11}} &  &  & {+} & {x_{21}} &  &  &  &  &  &  &  &  &  &  & {\le} & {50} \\[1ex]
-            &  &  & {x_{12}} &  &  & {+} & {x_{22}} &  &  &  &  &  &  &  &  & {\le} & {40} \\[1ex]
-            &  &  &  &  &  &  &  &  & {y_{11}} &  &  & {+} & {y_{21}} &  &  & {\ge} & {30} \\[1ex]
-            &  &  &  &  &  &  &  &  &  &  & {y_{12}} &  &  & {+} & {y_{22}} & {\ge} & {50} \\[1ex]
-            & {x_{11},} &  & {x_{12},} &  & {x_{21},} &  & {x_{22},} &  & {y_{11},} &  & {y_{12},} &  & {y_{21},} &  & {y_{22}} & {\ge} & {0}
+            {\min} & {2\,x_{1,1}} & {+} & {4\,x_{1,2}} & {+} & {3\,x_{2,1}} & {+} & {x_{2,2}} & {+} & {3\,y_{1,1}} & {+} & {5\,y_{1,2}} & {+} & {4\,y_{2,1}} & {+} & {2\,y_{2,2}} \\[1ex]
+            \text{subject to} & {x_{1,1}} & {+} & {x_{1,2}} &  &  &  &  &  &  &  &  &  &  &  &  & {\le} & {50} \\[1ex]
+            &  &  &  &  & {x_{2,1}} & {+} & {x_{2,2}} &  &  &  &  &  &  &  &  & {\le} & {40} \\[1ex]
+            & {x_{1,1}} &  &  & {+} & {x_{2,1}} &  &  & {-} & {y_{1,1}} & {-} & {y_{1,2}} &  &  &  &  & {=} & {0} \\[1ex]
+            &  &  & {x_{1,2}} &  &  & {+} & {x_{2,2}} &  &  &  &  & {-} & {y_{2,1}} & {-} & {y_{2,2}} & {=} & {0} \\[1ex]
+            & {x_{1,1}} &  &  & {+} & {x_{2,1}} &  &  &  &  &  &  &  &  &  &  & {\le} & {50} \\[1ex]
+            &  &  & {x_{1,2}} &  &  & {+} & {x_{2,2}} &  &  &  &  &  &  &  &  & {\le} & {40} \\[1ex]
+            &  &  &  &  &  &  &  &  & {y_{1,1}} &  &  & {+} & {y_{2,1}} &  &  & {\ge} & {30} \\[1ex]
+            &  &  &  &  &  &  &  &  &  &  & {y_{1,2}} &  &  & {+} & {y_{2,2}} & {\ge} & {50} \\[1ex]
+            & {x_{1,1},} &  & {x_{1,2},} &  & {x_{2,1},} &  & {x_{2,2},} &  & {y_{1,1},} &  & {y_{1,2},} &  & {y_{2,1},} &  & {y_{2,2}} & {\ge} & {0}
             \end{array}
             $$
 
@@ -902,8 +902,8 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
 
             $$
             \begin{gathered}
-            \bar x_{11} = 50,~~\bar x_{12} = 0,~~\bar x_{21} = 0,~~\bar x_{22} = 30,\\[0.5ex]
-            \bar y_{11} = 30,~~\bar y_{12} = 20,~~\bar y_{21} = 0,~~\bar y_{22} = 30
+            \bar x_{1,1} = 50,~~\bar x_{1,2} = 0,~~\bar x_{2,1} = 0,~~\bar x_{2,2} = 30,\\[0.5ex]
+            \bar y_{1,1} = 30,~~\bar y_{1,2} = 20,~~\bar y_{2,1} = 0,~~\bar y_{2,2} = 30
             \end{gathered}
             $$
 
@@ -1000,8 +1000,8 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
 
             $$
             \begin{gathered}
-            \tilde x_{11} = 40,~~\tilde x_{12} = 0,~~\tilde x_{21} = 0,~~\tilde x_{22} = 40,\\[0.5ex]
-            \tilde y_{11} = 30,~~\tilde y_{12} = 10,~~\tilde y_{21} = 0,~~\tilde y_{22} = 40
+            \tilde x_{1,1} = 40,~~\tilde x_{1,2} = 0,~~\tilde x_{2,1} = 0,~~\tilde x_{2,2} = 40,\\[0.5ex]
+            \tilde y_{1,1} = 30,~~\tilde y_{1,2} = 10,~~\tilde y_{2,1} = 0,~~\tilde y_{2,2} = 40
             \end{gathered}
             $$
 
@@ -1011,7 +1011,7 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
 
             - plant 1 and depot 1 are not saturated ($40 < 50$), hence $\tilde\lambda_1 = 0$ and $\tilde\theta_1 = 0$;
 
-            - the variables $\tilde x_{11}$, $\tilde x_{22}$, $\tilde y_{11}$, $\tilde y_{12}$ and $\tilde y_{22}$ are positive, hence the corresponding dual constraints are satisfied at equality:
+            - the variables $\tilde x_{1,1}$, $\tilde x_{2,2}$, $\tilde y_{1,1}$, $\tilde y_{1,2}$ and $\tilde y_{2,2}$ are positive, hence the corresponding dual constraints are satisfied at equality:
 
                 $$
                 \begin{cases}
@@ -1023,7 +1023,7 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
                 \end{cases}
                 $$
 
-            We obtain $\tilde\mu_1 = 2$, $\tilde\pi_1 = 5$, $\tilde\pi_2 = 7$, $\tilde\mu_2 = 5$ and $\lambda_2 + \theta_2 = -4$. The last equation has many solutions: we have to choose one that satisfies also the dual constraints of $x_{12}$ and $x_{21}$, that is, $\theta_2 \le 4 - 5 = -1$ and $\lambda_2 \le 3 - 2 = 1$, and the sign conditions. For example, $\tilde\theta_2 = -1$ and $\tilde\lambda_2 = -3$. The remaining dual constraint, of $y_{21}$, is satisfied: $-5 + 5 = 0 \le 4$. The dual solution
+            We obtain $\tilde\mu_1 = 2$, $\tilde\pi_1 = 5$, $\tilde\pi_2 = 7$, $\tilde\mu_2 = 5$ and $\lambda_2 + \theta_2 = -4$. The last equation has many solutions: we have to choose one that satisfies also the dual constraints of $x_{1,2}$ and $x_{2,1}$, that is, $\theta_2 \le 4 - 5 = -1$ and $\lambda_2 \le 3 - 2 = 1$, and the sign conditions. For example, $\tilde\theta_2 = -1$ and $\tilde\lambda_2 = -3$. The remaining dual constraint, of $y_{2,1}$, is satisfied: $-5 + 5 = 0 \le 4$. The dual solution
 
             $$
             \tilde\lambda_1 = 0,~~\tilde\lambda_2 = -3,~~\tilde\mu_1 = 2,~~\tilde\mu_2 = 5,~~\tilde\theta_1 = 0,~~\tilde\theta_2 = -1,~~\tilde\pi_1 = 5,~~\tilde\pi_2 = 7
@@ -1359,12 +1359,12 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
             $$
             \begin{array}{rrcrcrcrcrcrcrcr}
             {\min} &  &  &  &  &  &  &  &  &  &  &  &  & {w} \\[1ex]
-            \text{subject to} & {x_{11}} &  &  &  &  & {+} & {x_{21}} &  &  &  &  &  &  & {=} & {1} \\[1ex]
-            &  &  & {x_{12}} &  &  &  &  & {+} & {x_{22}} &  &  &  &  & {=} & {1} \\[1ex]
-            &  &  &  &  & {x_{13}} &  &  &  &  & {+} & {x_{23}} &  &  & {=} & {1} \\[1ex]
-            & {-2\,x_{11}} & {-} & {4\,x_{12}} & {-} & {4\,x_{13}} &  &  &  &  &  &  & {+} & {w} & {\ge} & {0} \\[1ex]
-            &  &  &  &  &  & {-} & {4\,x_{21}} & {-} & {12\,x_{22}} & {-} & {12\,x_{23}} & {+} & {w} & {\ge} & {0} \\[1ex]
-            & {x_{11},} &  & {x_{12},} &  & {x_{13},} &  & {x_{21},} &  & {x_{22},} &  & {x_{23}} &  &  & {\ge} & {0} \\[1ex]
+            \text{subject to} & {x_{1,1}} &  &  &  &  & {+} & {x_{2,1}} &  &  &  &  &  &  & {=} & {1} \\[1ex]
+            &  &  & {x_{1,2}} &  &  &  &  & {+} & {x_{2,2}} &  &  &  &  & {=} & {1} \\[1ex]
+            &  &  &  &  & {x_{1,3}} &  &  &  &  & {+} & {x_{2,3}} &  &  & {=} & {1} \\[1ex]
+            & {-2\,x_{1,1}} & {-} & {4\,x_{1,2}} & {-} & {4\,x_{1,3}} &  &  &  &  &  &  & {+} & {w} & {\ge} & {0} \\[1ex]
+            &  &  &  &  &  & {-} & {4\,x_{2,1}} & {-} & {12\,x_{2,2}} & {-} & {12\,x_{2,3}} & {+} & {w} & {\ge} & {0} \\[1ex]
+            & {x_{1,1},} &  & {x_{1,2},} &  & {x_{1,3},} &  & {x_{2,1},} &  & {x_{2,2},} &  & {x_{2,3}} &  &  & {\ge} & {0} \\[1ex]
             &  &  &  &  &  &  &  &  &  &  &  &  & {w} & {\gtreqless} & {0}
             \end{array}
             $$
@@ -1372,7 +1372,7 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
         3. For example, by assigning each job entirely to one machine, jobs $2$ and $3$ to machine $1$ and job $1$ to machine $2$:
 
             $$
-            \bar x_{11} = 0,~~\bar x_{12} = 1,~~\bar x_{13} = 1,~~\bar x_{21} = 1,~~\bar x_{22} = 0,~~\bar x_{23} = 0,
+            \bar x_{1,1} = 0,~~\bar x_{1,2} = 1,~~\bar x_{1,3} = 1,~~\bar x_{2,1} = 1,~~\bar x_{2,2} = 0,~~\bar x_{2,3} = 0,
             $$
 
             the working times of the two machines are $4 + 4 = 8$ and $4$ hours, and by setting
@@ -1458,12 +1458,12 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
         5. The solution of the question is
 
             $$
-            \tilde x_{11} = 0,~~\tilde x_{12} = \tfrac{3}{4},~~\tilde x_{13} = 1,~~\tilde x_{21} = 1,~~\tilde x_{22} = \tfrac{1}{4},~~\tilde x_{23} = 0,
+            \tilde x_{1,1} = 0,~~\tilde x_{1,2} = \tfrac{3}{4},~~\tilde x_{1,3} = 1,~~\tilde x_{2,1} = 1,~~\tilde x_{2,2} = \tfrac{1}{4},~~\tilde x_{2,3} = 0,
             $$
 
             in which the working times of the two machines are $4 \cdot \frac{3}{4} + 4 \cdot 1 = 7$ and $4 \cdot 1 + 12 \cdot \frac{1}{4} = 7$ hours: with $\tilde w = 7$ it is feasible, with value $7$.
 
-            The variables $\tilde x_{12}$, $\tilde x_{13}$, $\tilde x_{21}$, $\tilde x_{22}$ and $\tilde w$ are positive, hence, by the complementary slackness conditions, the corresponding dual constraints are satisfied at equality:
+            The variables $\tilde x_{1,2}$, $\tilde x_{1,3}$, $\tilde x_{2,1}$, $\tilde x_{2,2}$ and $\tilde w$ are positive, hence, by the complementary slackness conditions, the corresponding dual constraints are satisfied at equality:
 
             $$
             \begin{cases}
@@ -1475,7 +1475,7 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
             \end{cases}
             $$
 
-            From the first and the fourth equations, $\lambda_1 = 3\,\lambda_2$, hence $\tilde\lambda_2 = \frac{1}{4}$ and $\tilde\lambda_1 = \frac{3}{4}$; then $\tilde\mu_1 = 1$, $\tilde\mu_2 = 3$ and $\tilde\mu_3 = 3$. The remaining dual constraints, of $x_{11}$ and $x_{23}$, are satisfied: $1 - 2 \cdot \frac{3}{4} = -\frac{1}{2} \le 0$ and $3 - 12 \cdot \frac{1}{4} = 0 \le 0$; moreover $\tilde\lambda_1, \tilde\lambda_2 \ge 0$. Hence the dual solution
+            From the first and the fourth equations, $\lambda_1 = 3\,\lambda_2$, hence $\tilde\lambda_2 = \frac{1}{4}$ and $\tilde\lambda_1 = \frac{3}{4}$; then $\tilde\mu_1 = 1$, $\tilde\mu_2 = 3$ and $\tilde\mu_3 = 3$. The remaining dual constraints, of $x_{1,1}$ and $x_{2,3}$, are satisfied: $1 - 2 \cdot \frac{3}{4} = -\frac{1}{2} \le 0$ and $3 - 12 \cdot \frac{1}{4} = 0 \le 0$; moreover $\tilde\lambda_1, \tilde\lambda_2 \ge 0$. Hence the dual solution
 
             $$
             \tilde\mu_1 = 1,~~\tilde\mu_2 = 3,~~\tilde\mu_3 = 3,~~\tilde\lambda_1 = \tfrac{3}{4},~~\tilde\lambda_2 = \tfrac{1}{4}
@@ -1810,3 +1810,4 @@ Nine worked models, as in the lecture notes: the statement, the questions and th
 
             that is, the minimum cost is $10800$ euros per day. In this instance the optimal solution is integer, hence it is also an optimal plan with integer numbers of nurses.
     <!-- soluzione:fine -->
+

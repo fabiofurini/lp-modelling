@@ -182,7 +182,7 @@ Together with the solution, four numbers for each constraint and variable come f
 
 !!! example "Reduced costs in practice: is a third variable worth it?"
     Let us add to the 2×2 LP a variable $x_3 \ge 0$ with coefficient $c_3 = 20$
-    and consumptions $a_{13} = a_{23} = 1$. At the shadow prices the resources
+    and consumptions $a_{1,3} = a_{2,3} = 1$. At the shadow prices the resources
     absorbed are worth
 
     $$

@@ -265,8 +265,8 @@ Description of the objective function and of the constraints:
 
 With the 10 scenarios the model has 32 variables ($x_1$, $x_2$, 20 purchases and 10
 unmet demands) and 30 constraints; the CVaR adds $\eta$, the 10 $\xi_s$ and 10 rows:
-43 variables and 40 constraints. For scenario 4, for instance: $f_{14} \le 0.5\,x_1$,
-$f_{24} \le x_2$ and $f_{14} + f_{24} + u_4 \ge 100$.
+43 variables and 40 constraints. For scenario 4, for instance: $f_{1,4} \le 0.5\,x_1$,
+$f_{2,4} \le x_2$ and $f_{1,4} + f_{2,4} + u_4 \ge 100$.
 
 ```text
 r = 0.00: book F1 120  F2   0   mean cost 758   CVaR80 1050   service  89.2%

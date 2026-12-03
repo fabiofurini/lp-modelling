@@ -59,7 +59,7 @@ The general rule is in the technique [4.8 Ratios and percentages](techniques-08.
 
     A company has to produce $d=100$ kilograms of animal feed by mixing $r=3$ raw materials, whose costs per kilogram are $c_1 = 0.80$, $c_2 = 0.50$ and $c_3 = 0.30$ euros.
 
-    The feed has to contain at least $q_1 = 8$ kilograms of proteins, and one kilogram of each raw material contains, respectively, $p_{11} = 0.12$, $p_{12} = 0.08$ and $p_{13} = 0.03$ kilograms of them. Moreover, the first raw material has to be at least the $20\%$ of the blend.
+    The feed has to contain at least $q_1 = 8$ kilograms of proteins, and one kilogram of each raw material contains, respectively, $p_{1,1} = 0.12$, $p_{1,2} = 0.08$ and $p_{1,3} = 0.03$ kilograms of them. Moreover, the first raw material has to be at least the $20\%$ of the blend.
 
     The LP model for this instance reads as follows:
 
